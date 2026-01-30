@@ -1,0 +1,74 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+
+# Production
+build/
+dist/
+
+# Misc
+.DS_Store
+*.pem
+Thumbs.db
+Desktop.ini
+*.log
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files - NEVER commit private keys!
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.secret
+*.key
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# Hardhat
+artifacts/
+typechain-types/
+
+# Foundry
+lib/
+out/
+broadcast/
+cache/
+cache_forge/
+
+# Coverage
+coverage.json
+lcov.info
+
+# Slither (security analysis)
+slither-report/
+*.sarif
+
+# Gas reports
+gas-report.txt
+.gas-snapshot
