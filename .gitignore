@@ -54,8 +54,8 @@ next-env.d.ts
 artifacts/
 typechain-types/
 
-# Foundry
-lib/
+# Foundry (root level only, not src/lib)
+/lib/
 out/
 broadcast/
 cache/
